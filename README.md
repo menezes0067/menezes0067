@@ -1,5 +1,3 @@
-# Deivid Menezes
-
 ```typescript
 const deivid = {
   name: "Deivid Menezes",
