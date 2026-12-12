@@ -1,10 +1,4 @@
-<div align="center">
-
 # Deivid Menezes
-
-<img height="220em" src="./laptop.gif">
-
-</div>
 
 ```typescript
 const deivid = {
